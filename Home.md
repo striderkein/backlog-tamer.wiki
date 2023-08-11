@@ -10,7 +10,7 @@ Welcome to the backlog-tamer wiki!
 ERROR: Validation Failed: {"resource":"Release","code":"invalid","field":"target_commitish"}
 ```
 
-公式 GitHub の [この issue](https://github.com/release-drafter/release-drafter/issues/1125) を発見。
+困っていたところ、公式 GitHub の [この issue](https://github.com/release-drafter/release-drafter/issues/1125) を発見。
 [このコメント](https://github.com/release-drafter/release-drafter/issues/1125#issuecomment-1108163705) を参考に末尾に下記の 2 行を追記したら動いた。
 ```
 with:
